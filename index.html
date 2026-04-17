@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🌦️ Weather Dashboard</h1>
+
+  <select id="city" onchange="updateWeather()">
+    <option value="">Select City</option>
+    <option value="Delhi">Delhi</option>
+    <option value="Mumbai">Mumbai</option>
+    <option value="Kanpur">Kanpur</option>
+    <option value="Bangalore">Bangalore</option>
+  </select>
+
+  <div class="dashboard">
+    <div class="card">
+      <h3>🌡 Temperature</h3>
+      <p id="temp">--</p>
+    </div>
+
+    <div class="card">
+      <h3>💧 Humidity</h3>
+      <p id="humidity">--</p>
+    </div>
+
+    <div class="card">
+      <h3>🌬 Wind Speed</h3>
+      <p id="wind">--</p>
+    </div>
+
+    <div class="card">
+      <h3>🌤 Condition</h3>
+      <p id="condition">--</p>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
